@@ -1,11 +1,12 @@
-- 👋 Hi, I’m @Siddharth-1001 (Siddharth_Bhalsod)
-- 👀 I’m interested in Python , ML , DL , AI
-- 🌱 I’m currently learning Advance Python & Data Science
-- 💞️ I’m looking to collaborate in Projects releated to Python , Data Science , ML , DL , AI
-- 📫 Email - siddharthbhalsod147@gmail.com
-- 📫 Telegram - https://t.me/Siddharth_1001
+### Hi, I'm Siddharth
 
-<!---
-Siddharth-1001/Siddharth-1001 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm AI Technical Lead at Exigo Tech in Vadodara, India. I build LLM applications, RAG systems and AI agents in Python and Azure.
+
+**Projects**
+- [agent-eval-harness](https://github.com/Siddharth-1001/agent-eval-harness): evaluates AI agents on tool calls, cost and latency
+- [rag-production-patterns](https://github.com/Siddharth-1001/rag-production-patterns): reference RAG pipeline with hybrid search and reranking
+- [multi-agent-actor-patterns](https://github.com/Siddharth-1001/multi-agent-actor-patterns): actor-model multi-agent systems in Python
+
+**Stack:** Python, FastAPI, PostgreSQL, Azure OpenAI, Azure AI Search, LangGraph, LlamaIndex, AutoGen
+
+[LinkedIn](https://www.linkedin.com/in/siddharth-1001) · [dev.to](https://dev.to/siddharthbhalsod)
